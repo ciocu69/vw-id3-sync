@@ -1,14 +1,14 @@
 {
   "last_state": {
-    "timestamp": "29.11.2026 02:49",
+    "timestamp": "29.11.2026 10:28",
     "date": "29.11.2026",
-    "time": "02:49",
+    "time": "10:28",
     "weekday": 6,
-    "soc": 83,
+    "soc": 77,
     "battery_capacity_kwh": 58.0,
-    "current_energy_kwh": 48.14,
-    "range_km": 266,
-    "odometer": 41240,
+    "current_energy_kwh": 44.66,
+    "range_km": 246,
+    "odometer": 41265,
     "limit_soc": 100,
     "charging_state": "ready",
     "charge_power_kw": 0.0,
@@ -303,6 +303,18 @@
     }
   ],
   "trips": [
+    {
+      "id": "trip_1795940886",
+      "date": "29.11.2026",
+      "start_time": "02:49",
+      "end_time": "10:28",
+      "start_soc": 83,
+      "end_soc": 77,
+      "distance_km": 25,
+      "energy_used_kwh": 3.48,
+      "consumption_kwh_100km": 13.9,
+      "odometer_end": 41265
+    },
     {
       "id": "trip_1795778805",
       "date": "27.11.2026",
