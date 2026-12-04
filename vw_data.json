@@ -1,13 +1,13 @@
 {
   "last_state": {
-    "timestamp": "04.12.2026 08:23",
+    "timestamp": "04.12.2026 17:23",
     "date": "04.12.2026",
-    "time": "08:23",
+    "time": "17:23",
     "weekday": 4,
-    "soc": 71,
+    "soc": 69,
     "battery_capacity_kwh": 58.0,
-    "current_energy_kwh": 41.18,
-    "range_km": 227,
+    "current_energy_kwh": 40.02,
+    "range_km": 221,
     "odometer": 41600,
     "limit_soc": 80,
     "charging_state": "ready",
